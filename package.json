@@ -1,0 +1,36 @@
+{
+  "name": "claude-code-ask",
+  "version": "1.0.0",
+  "description": "Ask Claude from a script, cron job or build step through the Claude Code CLI you are already signed in to: one headless `claude -p`, no tools, the prompt on stdin, JSON answers checked by your own validator.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "claude-code-ask": "bin/claude-code-ask.js"
+  },
+  "files": ["index.js", "index.d.ts", "bin", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["claude", "claude-code", "headless", "cli", "automation", "scripting", "cron", "ci", "prompt", "json"],
+  "author": "Jeffrey Dick",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeffrey-nz/claude-code-ask.git"
+  },
+  "homepage": "https://github.com/jeffrey-nz/claude-code-ask#readme",
+  "bugs": {
+    "url": "https://github.com/jeffrey-nz/claude-code-ask/issues"
+  }
+}
